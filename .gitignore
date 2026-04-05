@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.vvp
+*.vcd
+results/dpu_detections/
+results/vis_output/
+results/golden/layer_*/
+results/pipeline_layers.csv
+results/graph_connectivity.json
+results/diagrama_sistema.txt
+results/layer_data_flow.json
+tb/golden_mem/
+tb/debug/
+models/

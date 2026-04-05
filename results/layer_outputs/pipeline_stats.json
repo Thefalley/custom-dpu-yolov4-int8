@@ -1,0 +1,5250 @@
+[
+  {
+    "shape": [
+      1,
+      52,
+      52,
+      255
+    ],
+    "dtype": "float32",
+    "min": -41.986045837402344,
+    "max": 10.212821960449219,
+    "mean": -8.442959785461426,
+    "std": 4.261631488800049,
+    "numel": 689520,
+    "node_idx": -1,
+    "op_type": "GraphOutput",
+    "name": "conv2d_93/BiasAdd:0"
+  },
+  {
+    "shape": [
+      1,
+      26,
+      26,
+      255
+    ],
+    "dtype": "float32",
+    "min": -33.84088134765625,
+    "max": 7.823429584503174,
+    "mean": -7.8443684577941895,
+    "std": 3.815972328186035,
+    "numel": 172380,
+    "node_idx": -1,
+    "op_type": "GraphOutput",
+    "name": "conv2d_101/BiasAdd:0"
+  },
+  {
+    "shape": [
+      1,
+      13,
+      13,
+      255
+    ],
+    "dtype": "float32",
+    "min": -30.36876106262207,
+    "max": 8.329717636108398,
+    "mean": -7.8668341636657715,
+    "std": 3.490478515625,
+    "numel": 43095,
+    "node_idx": -1,
+    "op_type": "GraphOutput",
+    "name": "conv2d_109/BiasAdd:0"
+  },
+  {
+    "shape": [
+      1,
+      3,
+      416,
+      416
+    ],
+    "dtype": "float32",
+    "min": 0.003921568859368563,
+    "max": 1.0,
+    "mean": 0.5569503903388977,
+    "std": 0.22165928781032562,
+    "numel": 519168,
+    "node_idx": 0,
+    "op_type": "Transpose",
+    "name": "conv2d/Conv2D__24:0"
+  },
+  {
+    "shape": [
+      1,
+      3,
+      416,
+      416
+    ],
+    "dtype": "int8",
+    "min": -127.0,
+    "max": 127.0,
+    "mean": 14.022345542907715,
+    "std": 56.52311706542969,
+    "numel": 519168,
+    "pct_sat_neg": 0.0005778476331360947,
+    "pct_sat_pos": 0.08841068786982248,
+    "pct_zero": 25.910687869822485,
+    "node_idx": 1,
+    "op_type": "QuantizeLinear",
+    "name": "conv2d/Conv2D__24:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      32,
+      416,
+      416
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 104.0,
+    "mean": -22.081199645996094,
+    "std": 16.951793670654297,
+    "numel": 5537792,
+    "pct_sat_neg": 0.001733542899408284,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 2.52721662352071,
+    "node_idx": 2,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      32,
+      416,
+      416
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 89.0,
+    "mean": -104.08377838134766,
+    "std": 13.501943588256836,
+    "numel": 5537792,
+    "pct_sat_neg": 0.0027628339959319525,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0027808917344674558,
+    "node_idx": 3,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      208,
+      208
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": 21.33876609802246,
+    "std": 11.549783706665039,
+    "numel": 2768896,
+    "pct_sat_neg": 0.00010834643121301775,
+    "pct_sat_pos": 0.00046950120192307694,
+    "pct_zero": 0.4361666165865385,
+    "node_idx": 4,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_1/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      208,
+      208
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -86.97250366210938,
+    "std": 15.124994277954102,
+    "numel": 2768896,
+    "pct_sat_neg": 0.00018057738535502959,
+    "pct_sat_pos": 0.00046950120192307694,
+    "pct_zero": 0.016685350406804734,
+    "node_idx": 5,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_1/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      208,
+      208
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": 6.756262302398682,
+    "std": 10.15329360961914,
+    "numel": 2768896,
+    "pct_sat_neg": 7.223095414201184e-05,
+    "pct_sat_pos": 3.611547707100592e-05,
+    "pct_zero": 2.904298319619083,
+    "node_idx": 6,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_3/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      208,
+      208
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": 25.084848403930664,
+    "std": 9.32777214050293,
+    "numel": 2768896,
+    "pct_sat_neg": 0.00018057738535502959,
+    "pct_sat_pos": 0.0006500785872781066,
+    "pct_zero": 0.13741939025517752,
+    "node_idx": 7,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_2/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      208,
+      208
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -96.5207748413086,
+    "std": 12.4431734085083,
+    "numel": 2768896,
+    "pct_sat_neg": 0.00010834643121301775,
+    "pct_sat_pos": 3.611547707100592e-05,
+    "pct_zero": 0.0,
+    "node_idx": 8,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_3/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      208,
+      208
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -89.37171936035156,
+    "std": 10.722043991088867,
+    "numel": 2768896,
+    "pct_sat_neg": 0.00018057738535502959,
+    "pct_sat_pos": 0.0006500785872781066,
+    "pct_zero": 0.011268028846153846,
+    "node_idx": 9,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_2/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      32,
+      208,
+      208
+    ],
+    "dtype": "int8",
+    "min": -118.0,
+    "max": 127.0,
+    "mean": 6.138016223907471,
+    "std": 12.6361722946167,
+    "numel": 1384448,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 7.223095414201184e-05,
+    "pct_zero": 3.458129160502959,
+    "node_idx": 10,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_4/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      32,
+      208,
+      208
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 127.0,
+    "mean": -94.39533233642578,
+    "std": 17.72289276123047,
+    "numel": 1384448,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 7.223095414201184e-05,
+    "pct_zero": 0.011629183616863905,
+    "node_idx": 11,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_4/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      208,
+      208
+    ],
+    "dtype": "int8",
+    "min": -118.0,
+    "max": 119.0,
+    "mean": 21.15456199645996,
+    "std": 12.426386833190918,
+    "numel": 2768896,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.44848199426775154,
+    "node_idx": 12,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_5/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      208,
+      208
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 110.0,
+    "mean": -87.38603210449219,
+    "std": 14.788957595825195,
+    "numel": 2768896,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 13,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_5/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      208,
+      208
+    ],
+    "dtype": "int8",
+    "min": -124.0,
+    "max": 68.0,
+    "mean": -92.51470947265625,
+    "std": 11.639081001281738,
+    "numel": 2768896,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0010473488350591716,
+    "node_idx": 14,
+    "op_type": "QLinearAdd",
+    "name": "add/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      208,
+      208
+    ],
+    "dtype": "int8",
+    "min": -125.0,
+    "max": 107.0,
+    "mean": 24.605777740478516,
+    "std": 8.662126541137695,
+    "numel": 2768896,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.19375953448594674,
+    "node_idx": 15,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_6/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      208,
+      208
+    ],
+    "dtype": "int8",
+    "min": -127.0,
+    "max": 84.0,
+    "mean": -88.71940612792969,
+    "std": 10.498649597167969,
+    "numel": 2768896,
+    "pct_sat_neg": 3.611547707100592e-05,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0054534370377218935,
+    "node_idx": 16,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_6/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      208,
+      208
+    ],
+    "dtype": "int8",
+    "min": -127.0,
+    "max": 84.0,
+    "mean": -90.55257415771484,
+    "std": 8.861339569091797,
+    "numel": 5537792,
+    "pct_sat_neg": 1.805773853550296e-05,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.003033700073964497,
+    "node_idx": 17,
+    "op_type": "QLinearConcat",
+    "name": "concatenate/concat:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      208,
+      208
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 97.0,
+    "mean": 4.434980392456055,
+    "std": 10.090389251708984,
+    "numel": 2768896,
+    "pct_sat_neg": 0.0002166928624260355,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 3.225906642936391,
+    "node_idx": 18,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_7/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      208,
+      208
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 71.0,
+    "mean": -96.34364318847656,
+    "std": 11.611371040344238,
+    "numel": 2768896,
+    "pct_sat_neg": 0.0003250392936390533,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0028892381656804734,
+    "node_idx": 19,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_7/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -101.0,
+    "max": 109.0,
+    "mean": 1.7988649606704712,
+    "std": 10.80939769744873,
+    "numel": 1384448,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 5.200050850591716,
+    "node_idx": 20,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_8/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -123.0,
+    "max": 94.0,
+    "mean": -96.94654083251953,
+    "std": 13.111857414245605,
+    "numel": 1384448,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 21,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_8/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -101.0,
+    "max": 119.0,
+    "mean": 64.24095916748047,
+    "std": 11.840816497802734,
+    "numel": 692224,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.012568186020710059,
+    "node_idx": 22,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_10/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -124.0,
+    "max": 110.0,
+    "mean": 1.3732751607894897,
+    "std": 13.399983406066895,
+    "numel": 692224,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 2.965658515162722,
+    "node_idx": 23,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_9/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -120.0,
+    "max": 104.0,
+    "mean": -53.36894989013672,
+    "std": 22.798803329467773,
+    "numel": 692224,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 1.1880547337278107,
+    "node_idx": 24,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_10/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -127.0,
+    "max": 97.0,
+    "mean": -94.12992858886719,
+    "std": 16.420495986938477,
+    "numel": 692224,
+    "pct_sat_neg": 0.00014446190828402367,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.010979105029585799,
+    "node_idx": 25,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_9/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -111.0,
+    "max": 127.0,
+    "mean": -1.0652389526367188,
+    "std": 17.375146865844727,
+    "numel": 692224,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.00014446190828402367,
+    "pct_zero": 3.251115245931953,
+    "node_idx": 26,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_11/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -125.0,
+    "max": 127.0,
+    "mean": -95.47307586669922,
+    "std": 20.209911346435547,
+    "numel": 692224,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.00014446190828402367,
+    "pct_zero": 0.0,
+    "node_idx": 27,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_11/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -106.0,
+    "max": 127.0,
+    "mean": 7.487298965454102,
+    "std": 17.94188690185547,
+    "numel": 692224,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.00014446190828402367,
+    "pct_zero": 1.9515359190088757,
+    "node_idx": 28,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_12/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -124.0,
+    "max": 127.0,
+    "mean": -92.01666259765625,
+    "std": 20.271791458129883,
+    "numel": 692224,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.00014446190828402367,
+    "pct_zero": 0.0,
+    "node_idx": 29,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_12/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -120.0,
+    "max": 101.0,
+    "mean": -66.85102844238281,
+    "std": 20.601533889770508,
+    "numel": 692224,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.06356323964497042,
+    "node_idx": 30,
+    "op_type": "QLinearAdd",
+    "name": "add_1/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -127.0,
+    "max": 104.0,
+    "mean": -0.3250811994075775,
+    "std": 13.75486946105957,
+    "numel": 692224,
+    "pct_sat_neg": 0.00014446190828402367,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 2.9252091808431953,
+    "node_idx": 31,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_13/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 84.0,
+    "mean": -97.50877380371094,
+    "std": 13.75694751739502,
+    "numel": 692224,
+    "pct_sat_neg": 0.00014446190828402367,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 32,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_13/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 116.0,
+    "mean": -1.0731786489486694,
+    "std": 13.989715576171875,
+    "numel": 692224,
+    "pct_sat_neg": 0.00014446190828402367,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 2.62270594489645,
+    "node_idx": 33,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_14/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 106.0,
+    "mean": -95.24369049072266,
+    "std": 15.234183311462402,
+    "numel": 692224,
+    "pct_sat_neg": 0.0005778476331360947,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 34,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_14/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 99.0,
+    "mean": -83.33617401123047,
+    "std": 19.23996353149414,
+    "numel": 692224,
+    "pct_sat_neg": 0.00028892381656804735,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0078009430473372785,
+    "node_idx": 35,
+    "op_type": "QLinearAdd",
+    "name": "add_2/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 123.0,
+    "mean": -11.449013710021973,
+    "std": 14.78989028930664,
+    "numel": 692224,
+    "pct_sat_neg": 0.0007223095414201183,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 1.8205089681952662,
+    "node_idx": 36,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_15/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      64,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 121.0,
+    "mean": -100.0501937866211,
+    "std": 15.536635398864746,
+    "numel": 692224,
+    "pct_sat_neg": 0.0013001571745562132,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.008089866863905327,
+    "node_idx": 37,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_15/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 121.0,
+    "mean": -99.50691986083984,
+    "std": 14.70991325378418,
+    "numel": 1384448,
+    "pct_sat_neg": 0.0006500785872781066,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.006356323964497042,
+    "node_idx": 38,
+    "op_type": "QLinearConcat",
+    "name": "concatenate_1/concat:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -92.0,
+    "max": 127.0,
+    "mean": 5.981648921966553,
+    "std": 10.71847915649414,
+    "numel": 1384448,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 7.223095414201184e-05,
+    "pct_zero": 2.8771033653846154,
+    "node_idx": 39,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_16/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      104,
+      104
+    ],
+    "dtype": "int8",
+    "min": -121.0,
+    "max": 127.0,
+    "mean": -97.86817169189453,
+    "std": 10.380337715148926,
+    "numel": 1384448,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 7.223095414201184e-05,
+    "pct_zero": 0.0,
+    "node_idx": 40,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_16/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -125.0,
+    "max": 127.0,
+    "mean": -9.95164680480957,
+    "std": 13.843141555786133,
+    "numel": 692224,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.00014446190828402367,
+    "pct_zero": 2.4609086076183435,
+    "node_idx": 41,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_17/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -127.0,
+    "max": 127.0,
+    "mean": -100.94110870361328,
+    "std": 13.508105278015137,
+    "numel": 692224,
+    "pct_sat_neg": 0.00028892381656804735,
+    "pct_sat_pos": 0.00014446190828402367,
+    "pct_zero": 0.0,
+    "node_idx": 42,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_17/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -100.0,
+    "max": 126.0,
+    "mean": 7.651014804840088,
+    "std": 14.785086631774902,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 2.7979382396449703,
+    "node_idx": 43,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_18/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": 23.108089447021484,
+    "std": 17.862510681152344,
+    "numel": 346112,
+    "pct_sat_neg": 0.00028892381656804735,
+    "pct_sat_pos": 0.0014446190828402367,
+    "pct_zero": 0.7436899038461539,
+    "node_idx": 44,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_19/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -123.0,
+    "max": 124.0,
+    "mean": -92.6919937133789,
+    "std": 17.82916831970215,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.014735114644970414,
+    "node_idx": 45,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_18/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -75.258056640625,
+    "std": 29.67535400390625,
+    "numel": 346112,
+    "pct_sat_neg": 0.00028892381656804735,
+    "pct_sat_pos": 0.0014446190828402367,
+    "pct_zero": 0.0,
+    "node_idx": 46,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_19/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -112.0,
+    "max": 116.0,
+    "mean": 4.575709819793701,
+    "std": 17.851049423217773,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 2.302722818047337,
+    "node_idx": 47,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_20/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -125.0,
+    "max": 106.0,
+    "mean": -92.4407730102539,
+    "std": 19.83732795715332,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.03640440088757397,
+    "node_idx": 48,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_20/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -4.9392218589782715,
+    "std": 15.495607376098633,
+    "numel": 346112,
+    "pct_sat_neg": 0.00028892381656804735,
+    "pct_sat_pos": 0.00028892381656804735,
+    "pct_zero": 2.1747295673076925,
+    "node_idx": 49,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_21/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -99.88972473144531,
+    "std": 16.706954956054688,
+    "numel": 346112,
+    "pct_sat_neg": 0.0005778476331360947,
+    "pct_sat_pos": 0.00028892381656804735,
+    "pct_zero": 0.0,
+    "node_idx": 50,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_21/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -127.0,
+    "max": 111.0,
+    "mean": -81.63737487792969,
+    "std": 27.2999267578125,
+    "numel": 346112,
+    "pct_sat_neg": 0.00028892381656804735,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.031203772189349114,
+    "node_idx": 51,
+    "op_type": "QLinearAdd",
+    "name": "add_3/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 116.0,
+    "mean": -15.88326358795166,
+    "std": 19.663448333740234,
+    "numel": 346112,
+    "pct_sat_neg": 0.0005778476331360947,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 1.4619545118343196,
+    "node_idx": 52,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_22/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 108.0,
+    "mean": -101.67212677001953,
+    "std": 17.02703857421875,
+    "numel": 346112,
+    "pct_sat_neg": 0.001733542899408284,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 53,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_22/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -117.0,
+    "max": 127.0,
+    "mean": 6.041622161865234,
+    "std": 15.476422309875488,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.001733542899408284,
+    "pct_zero": 2.773090791420118,
+    "node_idx": 54,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_23/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 127.0,
+    "mean": -95.41057586669922,
+    "std": 15.795865058898926,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.001733542899408284,
+    "pct_zero": 0.0,
+    "node_idx": 55,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_23/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -124.0,
+    "max": 124.0,
+    "mean": -73.16693115234375,
+    "std": 27.709596633911133,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.12539293639053253,
+    "node_idx": 56,
+    "op_type": "QLinearAdd",
+    "name": "add_4/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": 53.04000473022461,
+    "std": 9.113114356994629,
+    "numel": 346112,
+    "pct_sat_neg": 0.001733542899408284,
+    "pct_sat_pos": 0.00028892381656804735,
+    "pct_zero": 0.004044933431952663,
+    "node_idx": 57,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_24/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -71.81059265136719,
+    "std": 10.93073844909668,
+    "numel": 346112,
+    "pct_sat_neg": 0.001733542899408284,
+    "pct_sat_pos": 0.00028892381656804735,
+    "pct_zero": 0.0,
+    "node_idx": 58,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_24/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -3.510100841522217,
+    "std": 16.577749252319336,
+    "numel": 346112,
+    "pct_sat_neg": 0.00028892381656804735,
+    "pct_sat_pos": 0.0011556952662721894,
+    "pct_zero": 2.7976493158284024,
+    "node_idx": 59,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_25/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -97.81829071044922,
+    "std": 16.428085327148438,
+    "numel": 346112,
+    "pct_sat_neg": 0.0005778476331360947,
+    "pct_sat_pos": 0.0011556952662721894,
+    "pct_zero": 0.0,
+    "node_idx": 60,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_25/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 127.0,
+    "mean": -70.6654052734375,
+    "std": 30.030458450317383,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.00028892381656804735,
+    "pct_zero": 0.12972679363905326,
+    "node_idx": 61,
+    "op_type": "QLinearAdd",
+    "name": "add_5/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -119.0,
+    "max": 87.0,
+    "mean": -25.149524688720703,
+    "std": 12.615243911743164,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.23287259615384615,
+    "node_idx": 62,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_26/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 61.0,
+    "mean": -108.4299087524414,
+    "std": 8.177169799804688,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 63,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_26/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -23.9656982421875,
+    "std": 15.997293472290039,
+    "numel": 346112,
+    "pct_sat_neg": 0.002311390532544379,
+    "pct_sat_pos": 0.00028892381656804735,
+    "pct_zero": 0.5824704142011835,
+    "node_idx": 64,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_27/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -105.86698913574219,
+    "std": 13.112349510192871,
+    "numel": 346112,
+    "pct_sat_neg": 0.005778476331360947,
+    "pct_sat_pos": 0.00028892381656804735,
+    "pct_zero": 0.014446190828402367,
+    "node_idx": 65,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_27/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -78.27740478515625,
+    "std": 24.94915199279785,
+    "numel": 346112,
+    "pct_sat_neg": 0.001733542899408284,
+    "pct_sat_pos": 0.000866771449704142,
+    "pct_zero": 0.06471893491124261,
+    "node_idx": 66,
+    "op_type": "QLinearAdd",
+    "name": "add_6/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": 4.663412570953369,
+    "std": 16.177202224731445,
+    "numel": 346112,
+    "pct_sat_neg": 0.0014446190828402367,
+    "pct_sat_pos": 0.00028892381656804735,
+    "pct_zero": 2.40586862056213,
+    "node_idx": 67,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_28/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -97.35357666015625,
+    "std": 12.388657569885254,
+    "numel": 346112,
+    "pct_sat_neg": 0.001733542899408284,
+    "pct_sat_pos": 0.00028892381656804735,
+    "pct_zero": 0.007512019230769231,
+    "node_idx": 68,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_28/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -113.0,
+    "max": 112.0,
+    "mean": 7.710798740386963,
+    "std": 16.492403030395508,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 2.2200906065088755,
+    "node_idx": 69,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_29/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -125.0,
+    "max": 98.0,
+    "mean": -93.22999572753906,
+    "std": 16.589574813842773,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 70,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_29/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -81.43809509277344,
+    "std": 23.254589080810547,
+    "numel": 346112,
+    "pct_sat_neg": 0.006067400147928994,
+    "pct_sat_pos": 0.00028892381656804735,
+    "pct_zero": 0.04564996301775148,
+    "node_idx": 71,
+    "op_type": "QLinearAdd",
+    "name": "add_7/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -124.0,
+    "max": 84.0,
+    "mean": -40.626731872558594,
+    "std": 11.399147033691406,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.01849112426035503,
+    "node_idx": 72,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_30/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 62.0,
+    "mean": -113.10952758789062,
+    "std": 6.642889022827148,
+    "numel": 346112,
+    "pct_sat_neg": 0.0011556952662721894,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 73,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_30/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -125.0,
+    "max": 127.0,
+    "mean": 1.724508285522461,
+    "std": 14.352463722229004,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.000866771449704142,
+    "pct_zero": 3.2703286797337277,
+    "node_idx": 74,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_31/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -127.0,
+    "max": 127.0,
+    "mean": -97.83120727539062,
+    "std": 13.147271156311035,
+    "numel": 346112,
+    "pct_sat_neg": 0.0005778476331360947,
+    "pct_sat_pos": 0.000866771449704142,
+    "pct_zero": 0.0,
+    "node_idx": 75,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_31/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -74.99686431884766,
+    "std": 23.858932495117188,
+    "numel": 346112,
+    "pct_sat_neg": 0.000866771449704142,
+    "pct_sat_pos": 0.00028892381656804735,
+    "pct_zero": 0.05547337278106509,
+    "node_idx": 76,
+    "op_type": "QLinearAdd",
+    "name": "add_8/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -11.645874977111816,
+    "std": 15.730704307556152,
+    "numel": 346112,
+    "pct_sat_neg": 0.00028892381656804735,
+    "pct_sat_pos": 0.0005778476331360947,
+    "pct_zero": 2.0770733173076925,
+    "node_idx": 77,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_32/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -103.64037322998047,
+    "std": 10.359390258789062,
+    "numel": 346112,
+    "pct_sat_neg": 0.000866771449704142,
+    "pct_sat_pos": 0.0005778476331360947,
+    "pct_zero": 0.0,
+    "node_idx": 78,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_32/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -2.679811716079712,
+    "std": 15.692207336425781,
+    "numel": 346112,
+    "pct_sat_neg": 0.000866771449704142,
+    "pct_sat_pos": 0.003467085798816568,
+    "pct_zero": 3.2789963942307696,
+    "node_idx": 79,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_33/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -98.81646728515625,
+    "std": 15.709854125976562,
+    "numel": 346112,
+    "pct_sat_neg": 0.0020224667159763317,
+    "pct_sat_pos": 0.003467085798816568,
+    "pct_zero": 0.0,
+    "node_idx": 80,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_33/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -71.05192565917969,
+    "std": 24.730039596557617,
+    "numel": 346112,
+    "pct_sat_neg": 0.0026003143491124263,
+    "pct_sat_pos": 0.003467085798816568,
+    "pct_zero": 0.09447808801775147,
+    "node_idx": 81,
+    "op_type": "QLinearAdd",
+    "name": "add_9/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": 5.155799388885498,
+    "std": 16.12432861328125,
+    "numel": 346112,
+    "pct_sat_neg": 0.0005778476331360947,
+    "pct_sat_pos": 0.001733542899408284,
+    "pct_zero": 2.374087000739645,
+    "node_idx": 82,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_34/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -97.10428619384766,
+    "std": 11.81824016571045,
+    "numel": 346112,
+    "pct_sat_neg": 0.0005778476331360947,
+    "pct_sat_pos": 0.001733542899408284,
+    "pct_zero": 0.0,
+    "node_idx": 83,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_34/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -12.792494773864746,
+    "std": 17.329931259155273,
+    "numel": 346112,
+    "pct_sat_neg": 0.006067400147928994,
+    "pct_sat_pos": 0.0005778476331360947,
+    "pct_zero": 1.7875716531065087,
+    "node_idx": 84,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_35/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -101.2549819946289,
+    "std": 15.448227882385254,
+    "numel": 346112,
+    "pct_sat_neg": 0.009534485946745563,
+    "pct_sat_pos": 0.0005778476331360947,
+    "pct_zero": 0.0078009430473372785,
+    "node_idx": 85,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_35/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -72.34745025634766,
+    "std": 21.364429473876953,
+    "numel": 346112,
+    "pct_sat_neg": 0.002311390532544379,
+    "pct_sat_pos": 0.00028892381656804735,
+    "pct_zero": 0.03698224852071006,
+    "node_idx": 86,
+    "op_type": "QLinearAdd",
+    "name": "add_10/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -123.0,
+    "max": 127.0,
+    "mean": -10.980746269226074,
+    "std": 14.382503509521484,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.00028892381656804735,
+    "pct_zero": 2.062916050295858,
+    "node_idx": 87,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_36/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -127.0,
+    "max": 127.0,
+    "mean": -100.34170532226562,
+    "std": 14.115456581115723,
+    "numel": 346112,
+    "pct_sat_neg": 0.00028892381656804735,
+    "pct_sat_pos": 0.00028892381656804735,
+    "pct_zero": 0.003467085798816568,
+    "node_idx": 88,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_36/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -127.0,
+    "max": 127.0,
+    "mean": -100.3218002319336,
+    "std": 13.4742431640625,
+    "numel": 692224,
+    "pct_sat_neg": 0.00014446190828402367,
+    "pct_sat_pos": 0.00014446190828402367,
+    "pct_zero": 0.001733542899408284,
+    "node_idx": 89,
+    "op_type": "QLinearConcat",
+    "name": "concatenate_2/concat:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 123.0,
+    "mean": -23.51590347290039,
+    "std": 13.616266250610352,
+    "numel": 692224,
+    "pct_sat_neg": 0.0014446190828402367,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.43179664386094674,
+    "node_idx": 90,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_37/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 121.0,
+    "mean": -107.0006332397461,
+    "std": 9.66499137878418,
+    "numel": 692224,
+    "pct_sat_neg": 0.0018780048076923077,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0011556952662721894,
+    "node_idx": 91,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_37/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 122.0,
+    "mean": -22.695716857910156,
+    "std": 14.194134712219238,
+    "numel": 346112,
+    "pct_sat_neg": 0.000866771449704142,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.5298862795857988,
+    "node_idx": 92,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_38/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 120.0,
+    "mean": -4.5525641441345215,
+    "std": 14.054414749145508,
+    "numel": 346112,
+    "pct_sat_neg": 0.0005778476331360947,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 3.6288831360946747,
+    "node_idx": 93,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_86/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 118.0,
+    "mean": -107.138427734375,
+    "std": 10.995465278625488,
+    "numel": 346112,
+    "pct_sat_neg": 0.002311390532544379,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 94,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_38/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 116.0,
+    "mean": -94.2167739868164,
+    "std": 16.34198570251465,
+    "numel": 346112,
+    "pct_sat_neg": 0.0011556952662721894,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.01415726701183432,
+    "node_idx": 95,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_86/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -14.285676002502441,
+    "std": 17.348543167114258,
+    "numel": 173056,
+    "pct_sat_neg": 0.002311390532544379,
+    "pct_sat_pos": 0.0011556952662721894,
+    "pct_zero": 1.6214404585798818,
+    "node_idx": 96,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_39/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -121.0,
+    "max": 127.0,
+    "mean": 21.52633285522461,
+    "std": 10.97941780090332,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0005778476331360947,
+    "pct_zero": 0.31723835059171596,
+    "node_idx": 97,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_40/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 126.0,
+    "mean": -103.11446380615234,
+    "std": 13.839248657226562,
+    "numel": 173056,
+    "pct_sat_neg": 0.006934171597633136,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 98,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_39/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -127.0,
+    "max": 127.0,
+    "mean": -88.83084869384766,
+    "std": 14.259132385253906,
+    "numel": 173056,
+    "pct_sat_neg": 0.012712647928994084,
+    "pct_sat_pos": 0.0005778476331360947,
+    "pct_zero": 0.007512019230769231,
+    "node_idx": 99,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_40/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -4.619036674499512,
+    "std": 16.861080169677734,
+    "numel": 173056,
+    "pct_sat_neg": 0.0005778476331360947,
+    "pct_sat_pos": 0.001733542899408284,
+    "pct_zero": 2.503813794378698,
+    "node_idx": 100,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_41/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -97.97602081298828,
+    "std": 15.89913272857666,
+    "numel": 173056,
+    "pct_sat_neg": 0.001733542899408284,
+    "pct_sat_pos": 0.001733542899408284,
+    "pct_zero": 0.008089866863905327,
+    "node_idx": 101,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_41/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": 4.1092305183410645,
+    "std": 17.368066787719727,
+    "numel": 173056,
+    "pct_sat_neg": 0.0011556952662721894,
+    "pct_sat_pos": 0.0005778476331360947,
+    "pct_zero": 2.8903938609467454,
+    "node_idx": 102,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_42/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 126.0,
+    "mean": -96.94239807128906,
+    "std": 16.857282638549805,
+    "numel": 173056,
+    "pct_sat_neg": 0.003467085798816568,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.02831453402366864,
+    "node_idx": 103,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_42/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -127.0,
+    "max": 127.0,
+    "mean": -85.05646514892578,
+    "std": 16.482572555541992,
+    "numel": 173056,
+    "pct_sat_neg": 0.012134800295857989,
+    "pct_sat_pos": 0.0005778476331360947,
+    "pct_zero": 0.013290495562130177,
+    "node_idx": 104,
+    "op_type": "QLinearAdd",
+    "name": "add_11/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -123.0,
+    "max": 126.0,
+    "mean": -5.7229743003845215,
+    "std": 17.621904373168945,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 2.587601701183432,
+    "node_idx": 105,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_43/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -127.0,
+    "max": 125.0,
+    "mean": -100.58659362792969,
+    "std": 13.838459968566895,
+    "numel": 173056,
+    "pct_sat_neg": 0.012712647928994084,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.015601886094674557,
+    "node_idx": 106,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_43/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 107.0,
+    "mean": 9.871371269226074,
+    "std": 14.997136116027832,
+    "numel": 173056,
+    "pct_sat_neg": 0.007512019230769231,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 1.9831730769230769,
+    "node_idx": 107,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_44/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 85.0,
+    "mean": -95.5005111694336,
+    "std": 12.850499153137207,
+    "numel": 173056,
+    "pct_sat_neg": 0.00866771449704142,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 108,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_44/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 127.0,
+    "mean": -82.01354217529297,
+    "std": 18.37933921813965,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0011556952662721894,
+    "pct_zero": 0.016179733727810654,
+    "node_idx": 109,
+    "op_type": "QLinearAdd",
+    "name": "add_12/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": 26.335105895996094,
+    "std": 14.734740257263184,
+    "numel": 173056,
+    "pct_sat_neg": 0.002311390532544379,
+    "pct_sat_pos": 0.0005778476331360947,
+    "pct_zero": 0.445520525147929,
+    "node_idx": 110,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_45/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -87.09635162353516,
+    "std": 12.35638427734375,
+    "numel": 173056,
+    "pct_sat_neg": 0.0028892381656804734,
+    "pct_sat_pos": 0.0005778476331360947,
+    "pct_zero": 0.0,
+    "node_idx": 111,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_45/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 96.0,
+    "mean": 5.42958927154541,
+    "std": 11.870183944702148,
+    "numel": 173056,
+    "pct_sat_neg": 0.0011556952662721894,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 3.346315643491124,
+    "node_idx": 112,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_46/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 66.0,
+    "mean": -98.2096176147461,
+    "std": 10.969460487365723,
+    "numel": 173056,
+    "pct_sat_neg": 0.001733542899408284,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 113,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_46/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 124.0,
+    "mean": -78.52420806884766,
+    "std": 21.5739688873291,
+    "numel": 173056,
+    "pct_sat_neg": 0.0005778476331360947,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.04218287721893491,
+    "node_idx": 114,
+    "op_type": "QLinearAdd",
+    "name": "add_13/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 103.0,
+    "mean": -15.394380569458008,
+    "std": 16.159351348876953,
+    "numel": 173056,
+    "pct_sat_neg": 0.004044933431952663,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 1.8144415680473374,
+    "node_idx": 115,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_47/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 85.0,
+    "mean": -105.04972076416016,
+    "std": 10.385676383972168,
+    "numel": 173056,
+    "pct_sat_neg": 0.005778476331360947,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 116,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_47/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -97.0,
+    "max": 114.0,
+    "mean": -12.769219398498535,
+    "std": 13.805840492248535,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 1.8335105399408285,
+    "node_idx": 117,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_48/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -122.0,
+    "max": 104.0,
+    "mean": -103.91252899169922,
+    "std": 10.396278381347656,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0005778476331360947,
+    "node_idx": 118,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_48/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 106.0,
+    "mean": -86.49264526367188,
+    "std": 19.060470581054688,
+    "numel": 173056,
+    "pct_sat_neg": 0.002311390532544379,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.01849112426035503,
+    "node_idx": 119,
+    "op_type": "QLinearAdd",
+    "name": "add_14/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": 0.9745978116989136,
+    "std": 17.323335647583008,
+    "numel": 173056,
+    "pct_sat_neg": 0.0005778476331360947,
+    "pct_sat_pos": 0.002311390532544379,
+    "pct_zero": 2.520571375739645,
+    "node_idx": 120,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_49/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 126.0,
+    "mean": -98.71634674072266,
+    "std": 11.83707046508789,
+    "numel": 173056,
+    "pct_sat_neg": 0.0005778476331360947,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.00866771449704142,
+    "node_idx": 121,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_49/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 109.0,
+    "mean": -3.4260644912719727,
+    "std": 17.291366577148438,
+    "numel": 173056,
+    "pct_sat_neg": 0.006934171597633136,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 2.7141503328402363,
+    "node_idx": 122,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_50/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 94.0,
+    "mean": -98.56443786621094,
+    "std": 15.206571578979492,
+    "numel": 173056,
+    "pct_sat_neg": 0.00866771449704142,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.006356323964497042,
+    "node_idx": 123,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_50/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -127.0,
+    "max": 117.0,
+    "mean": -83.38642883300781,
+    "std": 18.79789924621582,
+    "numel": 173056,
+    "pct_sat_neg": 0.0005778476331360947,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.013868343195266272,
+    "node_idx": 124,
+    "op_type": "QLinearAdd",
+    "name": "add_15/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -120.0,
+    "max": 122.0,
+    "mean": 5.99729585647583,
+    "std": 15.021119117736816,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 2.398645525147929,
+    "node_idx": 125,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_51/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 117.0,
+    "mean": -97.17342376708984,
+    "std": 10.41073226928711,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 126,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_51/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 98.0,
+    "mean": -47.98219680786133,
+    "std": 10.235313415527344,
+    "numel": 173056,
+    "pct_sat_neg": 0.002311390532544379,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.005200628698224853,
+    "node_idx": 127,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_52/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 85.0,
+    "mean": -114.4813232421875,
+    "std": 6.613476276397705,
+    "numel": 173056,
+    "pct_sat_neg": 0.012134800295857989,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0005778476331360947,
+    "node_idx": 128,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_52/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 92.0,
+    "mean": -95.65335845947266,
+    "std": 12.268969535827637,
+    "numel": 173056,
+    "pct_sat_neg": 0.002311390532544379,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 129,
+    "op_type": "QLinearAdd",
+    "name": "add_16/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -106.0,
+    "max": 111.0,
+    "mean": -10.829598426818848,
+    "std": 10.357259750366211,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 2.2755639792899407,
+    "node_idx": 130,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_53/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -124.0,
+    "max": 99.0,
+    "mean": -105.12046813964844,
+    "std": 6.190393924713135,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.001733542899408284,
+    "node_idx": 131,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_53/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 113.0,
+    "mean": -59.646629333496094,
+    "std": 7.536135196685791,
+    "numel": 173056,
+    "pct_sat_neg": 0.0028892381656804734,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0005778476331360947,
+    "node_idx": 132,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_54/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 108.0,
+    "mean": -117.43509674072266,
+    "std": 4.911256790161133,
+    "numel": 173056,
+    "pct_sat_neg": 0.00982340976331361,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 133,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_54/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 102.0,
+    "mean": -112.17897033691406,
+    "std": 5.840299129486084,
+    "numel": 173056,
+    "pct_sat_neg": 0.008089866863905327,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 134,
+    "op_type": "QLinearAdd",
+    "name": "add_17/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 103.0,
+    "mean": -62.02104568481445,
+    "std": 9.217033386230469,
+    "numel": 173056,
+    "pct_sat_neg": 0.001733542899408284,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 135,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_55/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 95.0,
+    "mean": -118.08970642089844,
+    "std": 4.161128044128418,
+    "numel": 173056,
+    "pct_sat_neg": 0.013868343195266272,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 136,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_55/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 104.0,
+    "mean": -25.17972755432129,
+    "std": 13.949975967407227,
+    "numel": 173056,
+    "pct_sat_neg": 0.003467085798816568,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.39466993343195267,
+    "node_idx": 137,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_56/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 91.0,
+    "mean": -106.56968688964844,
+    "std": 11.086444854736328,
+    "numel": 173056,
+    "pct_sat_neg": 0.005200628698224853,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 138,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_56/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 101.0,
+    "mean": -112.25863647460938,
+    "std": 6.416135311126709,
+    "numel": 173056,
+    "pct_sat_neg": 0.06125184911242603,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 139,
+    "op_type": "QLinearAdd",
+    "name": "add_18/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 97.0,
+    "mean": -48.06913757324219,
+    "std": 10.245083808898926,
+    "numel": 173056,
+    "pct_sat_neg": 0.0005778476331360947,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.002311390532544379,
+    "node_idx": 140,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_57/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 84.0,
+    "mean": -114.388916015625,
+    "std": 6.671509742736816,
+    "numel": 173056,
+    "pct_sat_neg": 0.0011556952662721894,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0005778476331360947,
+    "node_idx": 141,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_57/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 84.0,
+    "mean": -114.3061294555664,
+    "std": 6.395503997802734,
+    "numel": 346112,
+    "pct_sat_neg": 0.0005778476331360947,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.00028892381656804735,
+    "node_idx": 142,
+    "op_type": "QLinearConcat",
+    "name": "concatenate_3/concat:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -119.0,
+    "max": 113.0,
+    "mean": -28.793806076049805,
+    "std": 9.6441068649292,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.06182969674556213,
+    "node_idx": 143,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_58/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -127.0,
+    "max": 103.0,
+    "mean": -111.28025817871094,
+    "std": 5.289541721343994,
+    "numel": 346112,
+    "pct_sat_neg": 0.00028892381656804735,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 144,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_58/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      1024,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -107.0,
+    "max": 115.0,
+    "mean": 29.603666305541992,
+    "std": 10.340697288513184,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.14677329881656803,
+    "node_idx": 145,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_59/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -104.0,
+    "max": 109.0,
+    "mean": 17.88913345336914,
+    "std": 8.102119445800781,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.3195497411242604,
+    "node_idx": 146,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_79/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      1024,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -123.0,
+    "max": 97.0,
+    "mean": -88.00670623779297,
+    "std": 8.043913841247559,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 147,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_59/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -123.0,
+    "max": 89.0,
+    "mean": -93.23345184326172,
+    "std": 9.047591209411621,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 148,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_79/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -109.0,
+    "max": 127.0,
+    "mean": 10.692688941955566,
+    "std": 15.229843139648438,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0011556952662721894,
+    "pct_zero": 1.1580066568047336,
+    "node_idx": 149,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_60/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -122.0,
+    "max": 109.0,
+    "mean": -4.0395708084106445,
+    "std": 11.420976638793945,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 5.370515902366864,
+    "node_idx": 150,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_61/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -124.0,
+    "max": 127.0,
+    "mean": -96.42021179199219,
+    "std": 9.935821533203125,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0011556952662721894,
+    "pct_zero": 0.010401257396449705,
+    "node_idx": 151,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_60/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -127.0,
+    "max": 94.0,
+    "mean": -102.5889892578125,
+    "std": 8.96841049194336,
+    "numel": 86528,
+    "pct_sat_neg": 0.002311390532544379,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0011556952662721894,
+    "node_idx": 152,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_61/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -106.0,
+    "max": 101.0,
+    "mean": -6.239691257476807,
+    "std": 6.93638801574707,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 3.5433616863905324,
+    "node_idx": 153,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_62/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -124.0,
+    "max": 81.0,
+    "mean": -103.33953094482422,
+    "std": 6.976893901824951,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 154,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_62/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 94.0,
+    "mean": -7.833013534545898,
+    "std": 13.040916442871094,
+    "numel": 86528,
+    "pct_sat_neg": 0.0011556952662721894,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 2.665033284023669,
+    "node_idx": 155,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_63/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 67.0,
+    "mean": -102.84014129638672,
+    "std": 9.919675827026367,
+    "numel": 86528,
+    "pct_sat_neg": 0.002311390532544379,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 156,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_63/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 94.0,
+    "mean": -100.71693420410156,
+    "std": 10.915472984313965,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 157,
+    "op_type": "QLinearAdd",
+    "name": "add_19/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -93.0,
+    "max": 100.0,
+    "mean": 1.4421920776367188,
+    "std": 7.97988748550415,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 5.725314349112426,
+    "node_idx": 158,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_64/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -121.0,
+    "max": 74.0,
+    "mean": -102.14785766601562,
+    "std": 5.170891761779785,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0011556952662721894,
+    "node_idx": 159,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_64/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -88.0,
+    "max": 109.0,
+    "mean": 23.466901779174805,
+    "std": 13.250168800354004,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.4599667159763314,
+    "node_idx": 160,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_65/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -118.0,
+    "max": 87.0,
+    "mean": -88.82931518554688,
+    "std": 12.582032203674316,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 161,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_65/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -125.0,
+    "max": 91.0,
+    "mean": -96.1090087890625,
+    "std": 12.456705093383789,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0011556952662721894,
+    "node_idx": 162,
+    "op_type": "QLinearAdd",
+    "name": "add_20/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -96.0,
+    "max": 113.0,
+    "mean": 31.38593292236328,
+    "std": 12.441645622253418,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.1976238905325444,
+    "node_idx": 163,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_66/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -120.0,
+    "max": 91.0,
+    "mean": -86.21439361572266,
+    "std": 8.735255241394043,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 164,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_66/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 115.0,
+    "mean": -4.974748134613037,
+    "std": 20.23893165588379,
+    "numel": 86528,
+    "pct_sat_neg": 0.002311390532544379,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 2.1449704142011834,
+    "node_idx": 165,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_67/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 103.0,
+    "mean": -99.85888671875,
+    "std": 15.006217956542969,
+    "numel": 86528,
+    "pct_sat_neg": 0.002311390532544379,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 166,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_67/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 92.0,
+    "mean": -90.48526763916016,
+    "std": 14.895401000976562,
+    "numel": 86528,
+    "pct_sat_neg": 0.0011556952662721894,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.003467085798816568,
+    "node_idx": 167,
+    "op_type": "QLinearAdd",
+    "name": "add_21/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -100.0,
+    "max": 90.0,
+    "mean": 2.5317931175231934,
+    "std": 11.093384742736816,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 4.11196375739645,
+    "node_idx": 168,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_68/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -123.0,
+    "max": 52.0,
+    "mean": -100.74217224121094,
+    "std": 7.387134075164795,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0011556952662721894,
+    "node_idx": 169,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_68/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -115.0,
+    "max": 83.0,
+    "mean": -14.034832954406738,
+    "std": 15.712312698364258,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 1.5035595414201182,
+    "node_idx": 170,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_69/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -125.0,
+    "max": 49.0,
+    "mean": -103.40791320800781,
+    "std": 12.787619590759277,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.012712647928994084,
+    "node_idx": 171,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_69/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 92.0,
+    "mean": -87.7296371459961,
+    "std": 16.618148803710938,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.006934171597633136,
+    "node_idx": 172,
+    "op_type": "QLinearAdd",
+    "name": "add_22/add:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -121.0,
+    "max": 104.0,
+    "mean": -10.754125595092773,
+    "std": 12.44129753112793,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 2.3633968195266273,
+    "node_idx": 173,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_70/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 84.0,
+    "mean": -104.66956329345703,
+    "std": 6.416153430938721,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0011556952662721894,
+    "node_idx": 174,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_70/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      1024,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -124.0,
+    "max": 104.0,
+    "mean": -100.07283020019531,
+    "std": 7.8311848640441895,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 175,
+    "op_type": "QLinearConcat",
+    "name": "concatenate_4/concat:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      1024,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -108.0,
+    "max": 97.0,
+    "mean": -10.792679786682129,
+    "std": 11.049849510192871,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 1.8450674926035502,
+    "node_idx": 176,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_71/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      1024,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -125.0,
+    "max": 74.0,
+    "mean": -104.45536804199219,
+    "std": 8.801985740661621,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 177,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_71/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -97.0,
+    "max": 95.0,
+    "mean": 4.499757289886475,
+    "std": 11.296748161315918,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 2.9458672337278107,
+    "node_idx": 178,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_72/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -122.0,
+    "max": 66.0,
+    "mean": -98.451416015625,
+    "std": 10.408677101135254,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 179,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_72/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      1024,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": 1.1381748914718628,
+    "std": 24.66145133972168,
+    "numel": 173056,
+    "pct_sat_neg": 0.006356323964497042,
+    "pct_sat_pos": 0.0028892381656804734,
+    "pct_zero": 1.7682137573964498,
+    "node_idx": 180,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_73/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      1024,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -93.75563049316406,
+    "std": 22.494653701782227,
+    "numel": 173056,
+    "pct_sat_neg": 0.014446190828402367,
+    "pct_sat_pos": 0.0028892381656804734,
+    "pct_zero": 0.0,
+    "node_idx": 181,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_73/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 111.0,
+    "mean": -34.55412292480469,
+    "std": 24.424217224121094,
+    "numel": 86528,
+    "pct_sat_neg": 0.002311390532544379,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.4703679733727811,
+    "node_idx": 182,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_74/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 104.0,
+    "mean": -96.3443374633789,
+    "std": 25.88040542602539,
+    "numel": 86528,
+    "pct_sat_neg": 0.010401257396449705,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0543176775147929,
+    "node_idx": 183,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_74/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -120.0,
+    "max": 104.0,
+    "mean": -63.7109489440918,
+    "std": 30.426313400268555,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.39987056213017746,
+    "node_idx": 184,
+    "op_type": "MaxPool",
+    "name": "max_pooling2d/MaxPool:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -118.0,
+    "max": 104.0,
+    "mean": -50.06187438964844,
+    "std": 31.641132354736328,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.7904955621301776,
+    "node_idx": 185,
+    "op_type": "MaxPool",
+    "name": "max_pooling2d_1/MaxPool:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -116.0,
+    "max": 104.0,
+    "mean": -42.572265625,
+    "std": 32.260013580322266,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.9569156804733728,
+    "node_idx": 186,
+    "op_type": "MaxPool",
+    "name": "max_pooling2d_2/MaxPool:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      2048,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 104.0,
+    "mean": -63.172359466552734,
+    "std": 36.51829528808594,
+    "numel": 346112,
+    "pct_sat_neg": 0.0026003143491124263,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.5503998705621301,
+    "node_idx": 187,
+    "op_type": "QLinearConcat",
+    "name": "concatenate_5/concat:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -35.0,
+    "max": 127.0,
+    "mean": 50.49287033081055,
+    "std": 15.842277526855469,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.004622781065088758,
+    "pct_zero": 0.024269600591715977,
+    "node_idx": 188,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_75/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -101.0,
+    "max": 127.0,
+    "mean": -67.89051055908203,
+    "std": 20.03853416442871,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.004622781065088758,
+    "pct_zero": 0.0,
+    "node_idx": 189,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_75/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      1024,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 94.0,
+    "mean": -16.564401626586914,
+    "std": 15.180129051208496,
+    "numel": 173056,
+    "pct_sat_neg": 0.023691752958579882,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 1.4735114644970415,
+    "node_idx": 190,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_76/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      1024,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 70.0,
+    "mean": -104.34568786621094,
+    "std": 11.764074325561523,
+    "numel": 173056,
+    "pct_sat_neg": 0.030048076923076924,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0011556952662721894,
+    "node_idx": 191,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_76/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -118.0,
+    "max": 123.0,
+    "mean": -29.863927841186523,
+    "std": 15.724043846130371,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.3259060650887574,
+    "node_idx": 192,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_77/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 120.0,
+    "mean": -106.39098358154297,
+    "std": 14.383435249328613,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0011556952662721894,
+    "node_idx": 193,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_77/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 108.0,
+    "mean": -20.154054641723633,
+    "std": 14.433799743652344,
+    "numel": 43264,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.7095968934911242,
+    "node_idx": 194,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_78/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 95.0,
+    "mean": -103.54301452636719,
+    "std": 15.364916801452637,
+    "numel": 43264,
+    "pct_sat_neg": 0.002311390532544379,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.011556952662721894,
+    "node_idx": 195,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_78/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 95.0,
+    "mean": -103.54301452636719,
+    "std": 15.364916801452637,
+    "numel": 173056,
+    "pct_sat_neg": 0.002311390532544379,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.011556952662721894,
+    "node_idx": 196,
+    "op_type": "Resize",
+    "name": "Resize__357:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -123.0,
+    "max": 89.0,
+    "mean": -93.36000061035156,
+    "std": 9.204812049865723,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0011556952662721894,
+    "node_idx": 197,
+    "op_type": "QLinearConcat",
+    "name": "concatenate_6/concat:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 102.0,
+    "mean": -16.353538513183594,
+    "std": 11.043597221374512,
+    "numel": 173056,
+    "pct_sat_neg": 0.0011556952662721894,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.8748613165680473,
+    "node_idx": 198,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_80/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 84.0,
+    "mean": -105.57047271728516,
+    "std": 10.149187088012695,
+    "numel": 173056,
+    "pct_sat_neg": 0.0011556952662721894,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.002311390532544379,
+    "node_idx": 199,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_80/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -116.0,
+    "max": 109.0,
+    "mean": -17.86599349975586,
+    "std": 11.939092636108398,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.774893676035503,
+    "node_idx": 200,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_81/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 96.0,
+    "mean": -105.69072723388672,
+    "std": 9.859267234802246,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0020224667159763317,
+    "node_idx": 201,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_81/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -111.0,
+    "max": 122.0,
+    "mean": -27.045066833496094,
+    "std": 9.027602195739746,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0762758875739645,
+    "node_idx": 202,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_82/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 119.0,
+    "mean": -109.75247192382812,
+    "std": 7.406517505645752,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 203,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_82/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -106.0,
+    "max": 127.0,
+    "mean": -27.23600959777832,
+    "std": 7.121140003204346,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.00028892381656804735,
+    "pct_zero": 0.04189395340236687,
+    "node_idx": 204,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_83/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -125.0,
+    "max": 126.0,
+    "mean": -110.69258880615234,
+    "std": 5.468643665313721,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 205,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_83/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -103.0,
+    "max": 116.0,
+    "mean": -21.321969985961914,
+    "std": 9.302241325378418,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.1935789571005917,
+    "node_idx": 206,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_84/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -124.0,
+    "max": 109.0,
+    "mean": -107.28858947753906,
+    "std": 8.077899932861328,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.001733542899408284,
+    "node_idx": 207,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_84/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -105.0,
+    "max": 122.0,
+    "mean": -23.662641525268555,
+    "std": 9.252516746520996,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.12134800295857988,
+    "node_idx": 208,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_85/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -125.0,
+    "max": 118.0,
+    "mean": -107.28536224365234,
+    "std": 9.35655689239502,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 209,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_85/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -125.0,
+    "max": 118.0,
+    "mean": -107.2853775024414,
+    "std": 9.35655689239502,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 210,
+    "op_type": "Resize",
+    "name": "Resize__395:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -125.0,
+    "max": 118.0,
+    "mean": -106.7834701538086,
+    "std": 8.40190601348877,
+    "numel": 692224,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 211,
+    "op_type": "QLinearConcat",
+    "name": "concatenate_7/concat:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 127.0,
+    "mean": -1.5132558345794678,
+    "std": 11.321756362915039,
+    "numel": 346112,
+    "pct_sat_neg": 0.0005778476331360947,
+    "pct_sat_pos": 0.0011556952662721894,
+    "pct_zero": 4.357260077662722,
+    "node_idx": 212,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_87/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 126.0,
+    "mean": -98.71991729736328,
+    "std": 11.542694091796875,
+    "numel": 346112,
+    "pct_sat_neg": 0.0005778476331360947,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0011556952662721894,
+    "node_idx": 213,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_87/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -114.0,
+    "max": 122.0,
+    "mean": 13.60317611694336,
+    "std": 10.445916175842285,
+    "numel": 692224,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 1.1276696560650887,
+    "node_idx": 214,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_88/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -125.0,
+    "max": 116.0,
+    "mean": -95.28531646728516,
+    "std": 9.976550102233887,
+    "numel": 692224,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 215,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_88/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -125.0,
+    "max": 108.0,
+    "mean": -29.788175582885742,
+    "std": 7.985860824584961,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.026292067307692308,
+    "node_idx": 216,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_89/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 98.0,
+    "mean": -109.5683364868164,
+    "std": 7.000802040100098,
+    "numel": 346112,
+    "pct_sat_neg": 0.00028892381656804735,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 217,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_89/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -103.0,
+    "max": 127.0,
+    "mean": 8.678567886352539,
+    "std": 8.153885841369629,
+    "numel": 692224,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.00014446190828402367,
+    "pct_zero": 1.9944411057692308,
+    "node_idx": 218,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_90/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -123.0,
+    "max": 127.0,
+    "mean": -98.10865783691406,
+    "std": 8.076497077941895,
+    "numel": 692224,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.00014446190828402367,
+    "pct_zero": 0.0,
+    "node_idx": 219,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_90/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 125.0,
+    "mean": 24.72308349609375,
+    "std": 5.954899787902832,
+    "numel": 346112,
+    "pct_sat_neg": 0.000866771449704142,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.035537629437869825,
+    "node_idx": 220,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_91/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      128,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 122.0,
+    "mean": -91.19229888916016,
+    "std": 7.225326061248779,
+    "numel": 346112,
+    "pct_sat_neg": 0.001733542899408284,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 221,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_91/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -102.0,
+    "max": 118.0,
+    "mean": -3.3593692779541016,
+    "std": 9.693282127380371,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 4.627981693786983,
+    "node_idx": 222,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_93/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 125.0,
+    "mean": 44.220455169677734,
+    "std": 5.264646530151367,
+    "numel": 692224,
+    "pct_sat_neg": 0.00014446190828402367,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0027447762573964496,
+    "node_idx": 223,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_92/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -124.0,
+    "max": 110.0,
+    "mean": -102.18474578857422,
+    "std": 9.631162643432617,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.001733542899408284,
+    "node_idx": 224,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_93/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 123.0,
+    "mean": -79.80674743652344,
+    "std": 8.228449821472168,
+    "numel": 692224,
+    "pct_sat_neg": 0.00014446190828402367,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.006211862056213018,
+    "node_idx": 225,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_92/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -124.0,
+    "max": 109.0,
+    "mean": -107.64706420898438,
+    "std": 7.536133289337158,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0011556952662721894,
+    "node_idx": 226,
+    "op_type": "QLinearConcat",
+    "name": "concatenate_8/concat:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      255,
+      52,
+      52
+    ],
+    "dtype": "int8",
+    "min": -104.0,
+    "max": 126.0,
+    "mean": 43.798404693603516,
+    "std": 18.7777099609375,
+    "numel": 689520,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.17214874115326603,
+    "node_idx": 227,
+    "op_type": "QLinearConv",
+    "name": "conv2d_93/BiasAdd_raw_output___4:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -116.0,
+    "max": 113.0,
+    "mean": -36.76582717895508,
+    "std": 7.904877662658691,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.016757581360946745,
+    "node_idx": 228,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_94/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      52,
+      52,
+      255
+    ],
+    "dtype": "int8",
+    "min": -104.0,
+    "max": 126.0,
+    "mean": 43.79840087890625,
+    "std": 18.777713775634766,
+    "numel": 689520,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.17214874115326603,
+    "node_idx": 229,
+    "op_type": "Transpose",
+    "name": "conv2d_93/BiasAdd:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 106.0,
+    "mean": -111.74404907226562,
+    "std": 6.675695419311523,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 230,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_94/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -120.0,
+    "max": 115.0,
+    "mean": -18.521181106567383,
+    "std": 9.903475761413574,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.35277598002958577,
+    "node_idx": 232,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_95/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 108.0,
+    "mean": -106.61334991455078,
+    "std": 8.312175750732422,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 233,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_95/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -115.0,
+    "max": 124.0,
+    "mean": -35.11566925048828,
+    "std": 6.9869608879089355,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.015024038461538462,
+    "node_idx": 234,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_96/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 123.0,
+    "mean": -111.7999496459961,
+    "std": 5.849417686462402,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 235,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_96/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -116.0,
+    "max": 120.0,
+    "mean": -21.38001251220703,
+    "std": 8.015798568725586,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.1317492603550296,
+    "node_idx": 236,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_97/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 117.0,
+    "mean": -107.81782531738281,
+    "std": 6.602123737335205,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 237,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_97/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -124.0,
+    "max": 118.0,
+    "mean": -25.478219985961914,
+    "std": 9.605148315429688,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.11268028846153845,
+    "node_idx": 238,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_98/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      256,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -128.0,
+    "max": 112.0,
+    "mean": -108.4205322265625,
+    "std": 9.000993728637695,
+    "numel": 173056,
+    "pct_sat_neg": 0.002311390532544379,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0005778476331360947,
+    "node_idx": 239,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_98/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -111.0,
+    "max": 118.0,
+    "mean": 43.57413864135742,
+    "std": 7.016503810882568,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.013579419378698224,
+    "node_idx": 240,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_99/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -115.0,
+    "max": 118.0,
+    "mean": -14.13284683227539,
+    "std": 12.020245552062988,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.9904308431952663,
+    "node_idx": 241,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_100/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -124.0,
+    "max": 103.0,
+    "mean": -80.36319732666016,
+    "std": 9.832006454467773,
+    "numel": 346112,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 242,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_99/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 112.0,
+    "mean": -104.3616943359375,
+    "std": 11.63098430633545,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.010401257396449705,
+    "node_idx": 243,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_100/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      255,
+      26,
+      26
+    ],
+    "dtype": "int8",
+    "min": -102.0,
+    "max": 127.0,
+    "mean": 40.884918212890625,
+    "std": 20.973770141601562,
+    "numel": 172380,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.004060795915999536,
+    "pct_zero": 0.21754263835711798,
+    "node_idx": 244,
+    "op_type": "QLinearConv",
+    "name": "conv2d_101/BiasAdd_raw_output___6:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      1024,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 112.0,
+    "mean": -104.06853485107422,
+    "std": 11.18475341796875,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.005200628698224853,
+    "node_idx": 245,
+    "op_type": "QLinearConcat",
+    "name": "concatenate_9/concat:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      26,
+      26,
+      255
+    ],
+    "dtype": "int8",
+    "min": -102.0,
+    "max": 127.0,
+    "mean": 40.884918212890625,
+    "std": 20.97376823425293,
+    "numel": 172380,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.004060795915999536,
+    "pct_zero": 0.21754263835711798,
+    "node_idx": 246,
+    "op_type": "Transpose",
+    "name": "conv2d_101/BiasAdd:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -114.0,
+    "max": 127.0,
+    "mean": -29.94070053100586,
+    "std": 11.428692817687988,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0011556952662721894,
+    "pct_zero": 0.14561760355029588,
+    "node_idx": 247,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_101/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 127.0,
+    "mean": -108.57931518554688,
+    "std": 10.534116744995117,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0011556952662721894,
+    "pct_zero": 0.003467085798816568,
+    "node_idx": 249,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_101/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      1024,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -112.0,
+    "max": 120.0,
+    "mean": -15.994412422180176,
+    "std": 10.501263618469238,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.689372226331361,
+    "node_idx": 250,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_102/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      1024,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 116.0,
+    "mean": -105.80188751220703,
+    "std": 9.808387756347656,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 251,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_102/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -117.0,
+    "max": 118.0,
+    "mean": -28.07648468017578,
+    "std": 10.298047065734863,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.10632396449704141,
+    "node_idx": 252,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_103/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 113.0,
+    "mean": -109.47018432617188,
+    "std": 8.614361763000488,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 253,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_103/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      1024,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -122.0,
+    "max": 117.0,
+    "mean": -41.849361419677734,
+    "std": 8.96361255645752,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.010401257396449705,
+    "node_idx": 254,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_104/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      1024,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -127.0,
+    "max": 113.0,
+    "mean": -112.84188079833984,
+    "std": 6.803999900817871,
+    "numel": 173056,
+    "pct_sat_neg": 0.001733542899408284,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 255,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_104/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -121.0,
+    "max": 120.0,
+    "mean": -13.857283592224121,
+    "std": 9.544658660888672,
+    "numel": 86528,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.7558247041420117,
+    "node_idx": 256,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_105/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      512,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -127.0,
+    "max": 115.0,
+    "mean": -105.4220962524414,
+    "std": 8.566839218139648,
+    "numel": 86528,
+    "pct_sat_neg": 0.0011556952662721894,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 257,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_105/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      1024,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -119.0,
+    "max": 115.0,
+    "mean": -2.493603229522705,
+    "std": 9.103679656982422,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 5.48492973372781,
+    "node_idx": 258,
+    "op_type": "QLinearConv",
+    "name": "batch_normalization_106/FusedBatchNormV3:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      1024,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -126.0,
+    "max": 106.0,
+    "mean": -100.16244506835938,
+    "std": 9.720071792602539,
+    "numel": 173056,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 0.0,
+    "node_idx": 259,
+    "op_type": "QLinearLeakyRelu",
+    "name": "leaky_re_lu_106/LeakyRelu:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      255,
+      13,
+      13
+    ],
+    "dtype": "int8",
+    "min": -108.0,
+    "max": 115.0,
+    "mean": 21.667362213134766,
+    "std": 20.11388397216797,
+    "numel": 43095,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 1.1393433112890126,
+    "node_idx": 260,
+    "op_type": "QLinearConv",
+    "name": "conv2d_109/BiasAdd_raw_output___8:0_quantized"
+  },
+  {
+    "shape": [
+      1,
+      13,
+      13,
+      255
+    ],
+    "dtype": "int8",
+    "min": -108.0,
+    "max": 115.0,
+    "mean": 21.667362213134766,
+    "std": 20.11388397216797,
+    "numel": 43095,
+    "pct_sat_neg": 0.0,
+    "pct_sat_pos": 0.0,
+    "pct_zero": 1.1393433112890126,
+    "node_idx": 261,
+    "op_type": "Transpose",
+    "name": "conv2d_109/BiasAdd:0_quantized"
+  }
+]
